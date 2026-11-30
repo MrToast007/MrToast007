@@ -1,0 +1,15 @@
+# Dependabot: security fixes for every ecosystem, grouped weekly version updates where updates are safe.
+# open-pull-requests-limit: 0 = security updates only (version updates off) for pinned/game-bound dependencies.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "06:00"
+      timezone: "America/Chicago"
+    open-pull-requests-limit: 2
+    groups:
+      github_actions-minor-patch:
+        update-types: ["minor", "patch"]
