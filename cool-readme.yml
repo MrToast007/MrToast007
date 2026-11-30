@@ -1,0 +1,11 @@
+# README cards, see https://github.com/pedrocatalao/github-cool-readme
+user: MrToast007
+show: [summary, languages, weekly, streaks]
+count:
+  private: true
+  orgs: true
+look:
+  style: dotmatrix
+  color: cyan
+  animations: true
+  background: none
