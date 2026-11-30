@@ -1,11 +1,18 @@
 # README cards, see https://github.com/pedrocatalao/github-cool-readme
 user: MrToast007
-show: [summary, languages, weekly, streaks]
+show: [about, languages, summary, contributions]
 count:
   private: true
   orgs: true
 look:
-  style: dotmatrix
-  color: cyan
-  animations: true
-  background: none
+  style: classic
+cards:
+  about:
+    title: About
+    headline: "Hi, I'm *ToastyToast*"
+    lines:
+      - "Game developer: Unreal Engine games and Bannerlord mods."
+      - "Tools in *Rust*, *C#* and *TypeScript*."
+    facts:
+      Building: "The Network, Bannerlord Enhanced Coop"
+      Based in: "US Central"
